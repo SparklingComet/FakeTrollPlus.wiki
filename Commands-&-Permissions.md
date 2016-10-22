@@ -1,143 +1,141 @@
 # Commands and Permissions
 
 ## Commands description
-Please notice that <arg> represents a required argument, while [arg] represents an optional parameter.
-Example: /command <arg1> [arg2]
 
 ### /faketrollplus
-<p>Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file.</p>
+<p>Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file. If you leave it out, it will display the plugin's help page.</p>
 <p>Usage: /faketrollplus [reload]</p>
 <p>aliases: /faketroll, /ftroll, /troll, /ftp
 <p>permission: faketrollplus.reload (Only for _/ftp reload_)
 
 ### /fakeop
 <p>Description: Make a player believe that they just got opped!
-<p>Usage: /fakeop <target>
+<p>Usage: /fakeop [target]
 <p>aliases: _none_
 <p>permission: faketrollplus.fakeop
 
 ### /fakedeop
 <p>Description: Make a player believe that they just got de-opped!
-<p>Usage: /fakedeop <target>
+<p>Usage: /fakedeop [target]
 <p>aliases: _none_
 <p>permission: faketrollplus.fakedeop
 
 ### /fakealert
 <p>Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast.
-<p>Usage: /fakealert <target> <message>
+<p>Usage: /fakealert [target] [message]
 <p>aliases: _none_
 <p>permission: faketrollplus.fakealert
 
 ### /fakebroadcast
 <p>Description: Send an Essentials broadcast message to a single player, making them believe it is a server-wide broadcast.
-<p>Usage: /fakebroadcast <target> <message>
+<p>Usage: /fakebroadcast [target] [message]
 <p>aliases: _none_
 <p>permission: faketrollplus.fakebroadcast
 
 ### /fakejoin
 <p>Description: Pretend that a certain player joined the game.
-<p>Usage: /fakejoin <target>
+<p>Usage: /fakejoin [target]
 <p>aliases: /fj
 <p>permission: faketrollplus.fakejoin
 
 ### /fakeleave
 <p>Description: Pretend that a certain player left the game.
-<p>Usage: /fakeleave <target>
+<p>Usage: /fakeleave [target]
 <p>aliases: /fl
 <p>permission: faketrollplus.fakeleave
 
 ### /hurt
 <p>Description: Hurt a player by applying a certain damage.
-<p>Usage: /hurt <target> <HP>
+<p>Usage: /hurt [target] [HP]
 <p>aliases: _none_
 <p>permission: faketrollplus.hurt
 
 ### /tprandom
 <p>Description: Teleport a player to a random location.
-<p>Usage: /tprandom <target>
+<p>Usage: /tprandom [target]
 <p>aliases: /tpr
 <p>permission: faketrollplus.tprandom
 
 ### /portal
 <p>Description: Banish the player by sending them very far away. (In the End Dimension)
-<p>Usage: /portal <target>
+<p>Usage: /portal [target]
 <p>aliases: _none_
 <p>permission: faketrollplus.portal
 
 ### /spam
 <p>Description: Annoy a player.
-<p>Usage: /spam <target> <times> <message>
+<p>Usage: /spam [target] [amount] [message]
 <p>aliases: _none_
 <p>permission: faketrollplus.spam
 
 ### /clearinv
 <p>Description: Clear someone's inventory.
-<p>Usage: /clearinv <target>
+<p>Usage: /clearinv [target]
 <p>aliases: _none_
 <p>permission: faketrollplus.clearinv
 
 ### /fakecrash
 <p>Description: Kick a player and show them a Java error message.
-<p>Usage: /fakecrash <target>
+<p>Usage: /fakecrash [target]
 <p>aliases: /crash, /fcrash
 <p>permission: faketrollplus.fakecrash
 
 ### /murder
 <p>Description: Kill a player.
-<p>Usage: /murder <target>
+<p>Usage: /murder [target]
 <p>aliases: /assassinate
 <p>permission: faketrollplus.murder
 
 ### /fakegod
 <p>Description: Make your target believe that they just got free god mode!
-<p>Usage: /fakegod <target> <on|off>
+<p>Usage: /fakegod [target] [on|off]
 <p>aliases: /fgod, /fg
 <p>permission: faketrollplus.fakegod
 
 ### /fakechat
 <p>Description: Send a chat message pretending to be someone else.
-<p>Usage: /fakechat <target> <message>
+<p>Usage: /fakechat [target] [message]
 <p>aliases: /fchat, /fc
 <p>permission: faketrollplus.fakechat
 
 ### /fakemsg
 <p>Description: Send a private message to someone pretending to be someone else.
-<p>Usage: /fakemsg <who-receives-the-msg> <fake-name> <message>
+<p>Usage: /fakemsg [who-receives-the-msg] [fake-name] [message]
 <p>aliases: /fmsg, /fpm
 <p>permission: faketrollplus.fakemsg
 
 ### /fakeafk
 <p>Description: Pretend to be afk or set another player afk.
-<p>Usage: /fakeafk <target>
+<p>Usage: /fakeafk [target]
 <p>aliases: /fafk
 <p>permission: faketrollplus.fakeafk
 
 ### /burn
 <p>Description: Set the target on fire.
-<p>Usage: /burn <target> <time>
+<p>Usage: /burn [target] [time]
 <p>aliases: _none_
 <p>permission: faketrollplus.burn
 
 ### /poison
-<p>Description: Apply poison effect on a player for <time> seconds.
-<p>Usage: /poison <target> <time>
+<p>Description: Apply poison effect on a player for [time] seconds.
+<p>Usage: /poison [target] [time]
 <p>aliases: _none_
 <p>permission: faketrollplus.poison
 
 ### /fakeban
 <p>Description: Make a player believe they just got banned.
-<p>Usage: /fakeban <target> <reason>
+<p>Usage: /fakeban [target] [reason]
 <p>aliases: /fban, /fb
 <p>permission: faketrollplus.fakeban
 
 ### /anvil
 <p>Description: Spawn an anvil on the target's head
-<p>Usage: /anvil <target>
+<p>Usage: /anvil [target]
 <p>aliases: _none_
 <p>permission: faketrollplus.anvil
 
 ### /forcecmd
 <p>Description: Force a player to run a command. Keep in mind that the target can only perform commands they are permitted to execute.
-<p>Usage: /forcecmd <target> <command> [args]
+<p>Usage: /forcecmd [target] [command] [args]
 <p>aliases: /fcmd
 <p>permission: faketrollplus.forcecmd
