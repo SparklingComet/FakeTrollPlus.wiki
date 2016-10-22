@@ -15,3 +15,7 @@ You may download the latest version from _here_.
 
 ## Discussion
 Please post reviews on the SpigotMC resource page. Suggestions and bug reports may be sent through a PM (Private Message) on [SpigotMC](https://www.spigotmc.org/members/lori00.114070/)
+
+
+# Commands & Permissions
+A full list of commands and permissions can be found [here](https://github.com/ShanerX/FakeTrollPlus/wiki/Commands-&-Permissions).
