@@ -17,127 +17,127 @@ Example: /command <arg1> [arg2]
 <p>permission: faketrollplus.fakeop
 
 ### /fakedeop
-Description: Make a player believe that they just got de-opped!
-Usage: /fakedeop <target>
-aliases: _none_
-permission: faketrollplus.fakedeop
+<p>Description: Make a player believe that they just got de-opped!
+<p>Usage: /fakedeop <target>
+<p>aliases: _none_
+<p>permission: faketrollplus.fakedeop
 
 ### /fakealert
-Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast.
-Usage: /fakealert <target> <message>
-aliases: _none_
-permission: faketrollplus.fakealert
+<p>Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast.
+<p>Usage: /fakealert <target> <message>
+<p>aliases: _none_
+<p>permission: faketrollplus.fakealert
 
 ### /fakebroadcast
-Description: Send an Essentials broadcast message to a single player, making them believe it is a server-wide broadcast.
-Usage: /fakebroadcast <target> <message>
-aliases: _none_
-permission: faketrollplus.fakebroadcast
+<p>Description: Send an Essentials broadcast message to a single player, making them believe it is a server-wide broadcast.
+<p>Usage: /fakebroadcast <target> <message>
+<p>aliases: _none_
+<p>permission: faketrollplus.fakebroadcast
 
 ### /fakejoin
-Description: Pretend that a certain player joined the game.
-Usage: /fakejoin <target>
-aliases: /fj
-permission: faketrollplus.fakejoin
+<p>Description: Pretend that a certain player joined the game.
+<p>Usage: /fakejoin <target>
+<p>aliases: /fj
+<p>permission: faketrollplus.fakejoin
 
 ### /fakeleave
-Description: Pretend that a certain player left the game.
-Usage: /fakeleave <target>
-aliases: /fl
-permission: faketrollplus.fakeleave
+<p>Description: Pretend that a certain player left the game.
+<p>Usage: /fakeleave <target>
+<p>aliases: /fl
+<p>permission: faketrollplus.fakeleave
 
 ### /hurt
-Description: Hurt a player by applying a certain damage.
-Usage: /hurt <target> <HP>
-aliases: _none_
-permission: faketrollplus.hurt
+<p>Description: Hurt a player by applying a certain damage.
+<p>Usage: /hurt <target> <HP>
+<p>aliases: _none_
+<p>permission: faketrollplus.hurt
 
 ### /tprandom
-Description: Teleport a player to a random location.
-Usage: /tprandom <target>
-aliases: /tpr
-permission: faketrollplus.tprandom
+<p>Description: Teleport a player to a random location.
+<p>Usage: /tprandom <target>
+<p>aliases: /tpr
+<p>permission: faketrollplus.tprandom
 
 ### /portal
-Description: Banish the player by sending them very far away. (In the End Dimension)
-Usage: /portal <target>
-aliases: _none_
-permission: faketrollplus.portal
+<p>Description: Banish the player by sending them very far away. (In the End Dimension)
+<p>Usage: /portal <target>
+<p>aliases: _none_
+<p>permission: faketrollplus.portal
 
 ### /spam
-Description: Annoy a player.
-Usage: /spam <target> <times> <message>
-aliases: _none_
-permission: faketrollplus.spam
+<p>Description: Annoy a player.
+<p>Usage: /spam <target> <times> <message>
+<p>aliases: _none_
+<p>permission: faketrollplus.spam
 
 ### /clearinv
-Description: Clear someone's inventory.
-Usage: /clearinv <target>
-aliases: _none_
-permission: faketrollplus.clearinv
+<p>Description: Clear someone's inventory.
+<p>Usage: /clearinv <target>
+<p>aliases: _none_
+<p>permission: faketrollplus.clearinv
 
 ### /fakecrash
-Description: Kick a player and show them a Java error message.
-Usage: /fakecrash <target>
-aliases: /crash, /fcrash
-permission: faketrollplus.fakecrash
+<p>Description: Kick a player and show them a Java error message.
+<p>Usage: /fakecrash <target>
+<p>aliases: /crash, /fcrash
+<p>permission: faketrollplus.fakecrash
 
 ### /murder
-Description: Kill a player.
-Usage: /murder <target>
-aliases: /assassinate
-permission: faketrollplus.murder
+<p>Description: Kill a player.
+<p>Usage: /murder <target>
+<p>aliases: /assassinate
+<p>permission: faketrollplus.murder
 
 ### /fakegod
-Description: Make your target believe that they just got free god mode!
-Usage: /fakegod <target> <on|off>
-aliases: /fgod, /fg
-permission: faketrollplus.fakegod
+<p>Description: Make your target believe that they just got free god mode!
+<p>Usage: /fakegod <target> <on|off>
+<p>aliases: /fgod, /fg
+<p>permission: faketrollplus.fakegod
 
 ### /fakechat
-Description: Send a chat message pretending to be someone else.
-Usage: /fakechat <target> <message>
-aliases: /fchat, /fc
-permission: faketrollplus.fakechat
+<p>Description: Send a chat message pretending to be someone else.
+<p>Usage: /fakechat <target> <message>
+<p>aliases: /fchat, /fc
+<p>permission: faketrollplus.fakechat
 
 ### /fakemsg
-Description: Send a private message to someone pretending to be someone else.
-Usage: /fakemsg <who-receives-the-msg> <fake-name> <message>
-aliases: /fmsg, /fpm
-permission: faketrollplus.fakemsg
+<p>Description: Send a private message to someone pretending to be someone else.
+<p>Usage: /fakemsg <who-receives-the-msg> <fake-name> <message>
+<p>aliases: /fmsg, /fpm
+<p>permission: faketrollplus.fakemsg
 
 ### /fakeafk
-Description: Pretend to be afk or set another player afk.
-Usage: /fakeafk <target>
-aliases: /fafk
-permission: faketrollplus.fakeafk
+<p>Description: Pretend to be afk or set another player afk.
+<p>Usage: /fakeafk <target>
+<p>aliases: /fafk
+<p>permission: faketrollplus.fakeafk
 
 ### /burn
-Description: Set the target on fire.
-Usage: /burn <target> <time>
-aliases: _none_
-permission: faketrollplus.burn
+<p>Description: Set the target on fire.
+<p>Usage: /burn <target> <time>
+<p>aliases: _none_
+<p>permission: faketrollplus.burn
 
 ### /poison
-Description: Apply poison effect on a player for <time> seconds.
-Usage: /poison <target> <time>
-aliases: _none_
-permission: faketrollplus.poison
+<p>Description: Apply poison effect on a player for <time> seconds.
+<p>Usage: /poison <target> <time>
+<p>aliases: _none_
+<p>permission: faketrollplus.poison
 
 ### /fakeban
-Description: Make a player believe they just got banned.
-Usage: /fakeban <target> <reason>
-aliases: /fban, /fb
-permission: faketrollplus.fakeban
+<p>Description: Make a player believe they just got banned.
+<p>Usage: /fakeban <target> <reason>
+<p>aliases: /fban, /fb
+<p>permission: faketrollplus.fakeban
 
 ### /anvil
-Description: Spawn an anvil on the target's head
-Usage: /anvil <target>
-aliases: _none_
-permission: faketrollplus.anvil
+<p>Description: Spawn an anvil on the target's head
+<p>Usage: /anvil <target>
+<p>aliases: _none_
+<p>permission: faketrollplus.anvil
 
 ### /forcecmd
-Description: Force a player to run a command. Keep in mind that the target can only perform commands they are permitted to execute.
-Usage: /forcecmd <target> <command> [args]
-aliases: /fcmd
-permission: faketrollplus.forcecmd
+<p>Description: Force a player to run a command. Keep in mind that the target can only perform commands they are permitted to execute.
+<p>Usage: /forcecmd <target> <command> [args]
+<p>aliases: /fcmd
+<p>permission: faketrollplus.forcecmd
