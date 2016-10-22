@@ -11,10 +11,10 @@ Example: /command <arg1> [arg2]
 <p>permission: faketrollplus.reload (Only for _/ftp reload_)
 
 ### /fakeop
-Description: Make a player believe that they just got opped!
-Usage: /fakeop <target>
-aliases: _none_
-permission: faketrollplus.fakeop
+<p>Description: Make a player believe that they just got opped!
+<p>Usage: /fakeop <target>
+<p>aliases: _none_
+<p>permission: faketrollplus.fakeop
 
 ### /fakedeop
 Description: Make a player believe that they just got de-opped!
