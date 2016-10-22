@@ -1,4 +1,4 @@
-## Download
+## Downloads
 You may download the latest version [here](https://www.spigotmc.org/members/114070/).
 
 ## Contact the author
