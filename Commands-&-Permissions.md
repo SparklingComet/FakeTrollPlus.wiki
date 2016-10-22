@@ -7,8 +7,8 @@ Example: /command <arg1> [arg2]
 ### /faketrollplus
 <p>Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file.</p>
 <p>Usage: /faketrollplus [reload]</p>
-aliases: /faketroll, /ftroll, /troll, /ftp
-permission: faketrollplus.reload (Only for _/ftp reload_)
+<p>aliases: /faketroll, /ftroll, /troll, /ftp
+<p>permission: faketrollplus.reload (Only for _/ftp reload_)
 
 ### /fakeop
 Description: Make a player believe that they just got opped!
