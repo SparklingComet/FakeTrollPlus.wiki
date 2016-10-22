@@ -14,4 +14,4 @@ You may download the latest version from _here_.
 
 
 ## Discussion
-Please post reviews on the SpigotMC resource page. Suggestions and bug reports may be sent through a PM (Private Message) on SpigotMC @Lori00 or on GitHub (Issue-tracker)
+Please post reviews on the SpigotMC resource page. Suggestions and bug reports may be sent through a PM (Private Message) on [SpigotMC](https://www.spigotmc.org/members/lori00.114070/)
