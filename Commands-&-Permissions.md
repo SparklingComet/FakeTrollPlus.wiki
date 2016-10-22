@@ -5,8 +5,8 @@ Please notice that <arg> represents a required argument, while [arg] represents 
 Example: /command <arg1> [arg2]
 
 ### /faketrollplus
-Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file.
-Usage: /faketrollplus [reload]
+<p>Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file.</p>
+<p>Usage: /faketrollplus [reload]</p>
 aliases: /faketroll, /ftroll, /troll, /ftp
 permission: faketrollplus.reload (Only for _/ftp reload_)
 
