@@ -1,0 +1,17 @@
+# FakeTrollPlus - v1.0.0 MC 1.8-1.10
+
+### Description
+This plugin allows server administrators to have some fun trolling their players. Most of the features do not count as "abuse" as they either count as admin tools or do not do any damage to the players.
+
+##### Author: Lori00 / ShanerX
+##### Version: 1.0.0
+##### Name: FakeTrollPlus
+##### Tested versions: MC-1.8.X, 1.9.X, 1.10.X
+
+
+### Downloads
+You may download the latest version from _here_.
+
+
+### Discussion
+Please post reviews on the SpigotMC resource page. Suggestions and bug reports may be sent through a PM (Private Message) on SpigotMC @Lori00 or on GitHub (Issue-tracker)
