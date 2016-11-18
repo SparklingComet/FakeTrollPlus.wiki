@@ -11,43 +11,43 @@
 ### /fakeop
 <p>Description: Make a player believe that they just got opped!
 <p>Usage: /fakeop [target]
-<p>aliases: _none_
+<p>aliases: /fop
 <p>permission: faketrollplus.fakeop
 
 ### /fakedeop
 <p>Description: Make a player believe that they just got de-opped!
 <p>Usage: /fakedeop [target]
-<p>aliases: _none_
+<p>aliases: /fdeop
 <p>permission: faketrollplus.fakedeop
 
 ### /fakealert
 <p>Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast.
 <p>Usage: /fakealert [target] [message]
-<p>aliases: _none_
+<p>aliases: /falert, /fbungeealert, /fbalert, /fakebungeealert
 <p>permission: faketrollplus.fakealert
 
 ### /fakebroadcast
 <p>Description: Send an Essentials broadcast message to a single player, making them believe it is a server-wide broadcast.
 <p>Usage: /fakebroadcast [target] [message]
-<p>aliases: _none_
+<p>aliases: /fbc, /fbroad, /fbroadcast
 <p>permission: faketrollplus.fakebroadcast
 
 ### /fakejoin
 <p>Description: Pretend that a certain player joined the game.
 <p>Usage: /fakejoin [target]
-<p>aliases: /fj
+<p>aliases: /fj, /fjoin
 <p>permission: faketrollplus.fakejoin
 
 ### /fakeleave
 <p>Description: Pretend that a certain player left the game.
 <p>Usage: /fakeleave [target]
-<p>aliases: /fl
+<p>aliases: /fl, /fleave, /fq, /fakequit
 <p>permission: faketrollplus.fakeleave
 
 ### /hurt
 <p>Description: Hurt a player by applying a certain damage.
 <p>Usage: /hurt [target] [HP]
-<p>aliases: _none_
+<p>aliases: /fhurt, /fakehurt
 <p>permission: faketrollplus.hurt
 
 ### /tprandom
@@ -101,7 +101,7 @@
 ### /fakemsg
 <p>Description: Send a private message to someone pretending to be someone else.
 <p>Usage: /fakemsg [who-receives-the-msg] [fake-name] [message]
-<p>aliases: /fmsg, /fpm
+<p>aliases: /fmsg, /fpm, /fakepm, /ftell, /faketell
 <p>permission: faketrollplus.fakemsg
 
 ### /fakeafk
@@ -113,13 +113,13 @@
 ### /burn
 <p>Description: Set the target on fire.
 <p>Usage: /burn [target] [time]
-<p>aliases: _none_
+<p>aliases: /fburn, /fakeburn
 <p>permission: faketrollplus.burn
 
 ### /poison
 <p>Description: Apply poison effect on a player for [time] seconds.
 <p>Usage: /poison [target] [time]
-<p>aliases: _none_
+<p>aliases: /fpoison, /fakepoison
 <p>permission: faketrollplus.poison
 
 ### /fakeban
@@ -131,7 +131,7 @@
 ### /anvil
 <p>Description: Spawn an anvil on the target's head
 <p>Usage: /anvil [target]
-<p>aliases: _none_
+<p>aliases: /fanvil, /fakeanvil
 <p>permission: faketrollplus.anvil
 
 ### /forcecmd
