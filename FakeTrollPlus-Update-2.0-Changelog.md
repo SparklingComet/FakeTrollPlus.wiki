@@ -33,6 +33,12 @@
 <p>Aliases: /fbc, /fbroad, /fbroadcast </p>
 <p> </p>
 <p> </p>
+### * Added aliases to other commands</p>
+<p>Permission: _N/A_ </p>
+<p>Description: Added aliases to commands such as /anvil, /hurt, /murder... </p>
+<p>Aliases: _N/A_ </p>
+<p> </p>
+<p> </p>
 ### * Added aliases to /fakealert </p>
 <p>Permission: _faketroll.fakealert_ </p>
 <p>Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast. </p>
@@ -65,6 +71,6 @@
 <p> </p>
 <P> </p>
 ### * Fixed bug on /fmsg </p>
-<p>Description: Description: The plugin threw a _NullPointerException_ when a player's health went under 0. </p>
+<p>Description: _No description_ </p>
 <p> </p>
 <P> </p>
