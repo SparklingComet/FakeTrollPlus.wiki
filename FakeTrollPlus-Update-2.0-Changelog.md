@@ -51,7 +51,7 @@
 * Added option to change the /fakemsg message;
 * Added option to change the /tprandom teleportation bounds (max x and z);
 * Added option to enable/disable unexisting names when using /fchat;
-* Added option to enable/disable the message on /tpr;
+* Added option to enable/disable the message on /tpr; </p>
 <p> </p>
 <P> </p>
 <p> </p>
