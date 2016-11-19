@@ -74,3 +74,7 @@
 <p>Description: _No description_ </p>
 <p> </p>
 <P> </p>
+### + Added fake ban broadcast on /fban </p>
+<p>Description: You can now enable (and edit) a fake ban message which gets broadcasted when a player is kicked by /fakeban </p>
+<p> </p>
+<P> </p>
