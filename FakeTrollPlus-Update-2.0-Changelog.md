@@ -23,6 +23,12 @@
 <p>Aliases: /ftp help </p>
 <p> </p>
 <p> </p>
+### + Added config option to change /tpr bounds </p>
+<p>Permission: _faketrollplus.tprandom_ </p>
+<p>Description: You may now change the max x and z values, randomly generated on /tpr. </p>
+<p>Aliases: /tpr </p>
+<p> </p>
+<p> </p>
 ### * Fixed critical bug on /hurt </p>
 <p>Description: The plugin threw a _NullPointerException_ when a player's health went under 0. </p>
 <p> </p>
