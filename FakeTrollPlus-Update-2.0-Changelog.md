@@ -1,7 +1,7 @@
 ### Legend: </p>
-<p>-Additions are marked with a plus sign (+). </p>
+<p>- Additions are marked with a plus sign (+). </p>
 <p>- Bug fixes and tweaks are marked with an asterisk (*). </p>
-<p>-Removal is marked with a minus sign (-). </p>
+<p>- Removal is marked with a minus sign (-). </p>
 <p>  </p>
 <p> </p>
 ## Commands </p>
@@ -42,7 +42,7 @@
 <p> </p>
 ## Configuration </p>
 ### + Config version 2.0 </p>
-<p>Description: The configuration has been completely redesigned to allow lots and lots of more settings to customize the plugin, which were absent in previous versions. A few of the changes include:
+<p>Description: The configuration has been completely redesigned to allow lots and lots of more settings to customize the plugin, which were absent in previous versions. A few of the changes include: </p>
 * Added option to change the /fakebroadcast message;
 * Added option to change the /fakealertmessage;
 * Added option to change the /fakeafk message;
