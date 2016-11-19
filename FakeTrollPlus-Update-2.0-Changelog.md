@@ -1,4 +1,7 @@
-
+#### Legend:
+* Additions are marked with a plus sign (+).
+* Bug fixes and tweaks are marked with an asterisk (*).
+* Removal is marked with a minus sign (-).
 ## Commands
 ### + Added /freeze
 <p>Permission: _faketroll.freeze_
@@ -50,3 +53,13 @@
 <p>
 <P>
 <p>
+## General Additions & Fixes
+### * Huge code cleanup
+<p>Description: Changed the whole code structure and made a general cleanup. There will be another cleanup to remove more garbage in further versions.
+<p>
+<P>
+### * Fixed critical bug on /hurt
+<p>Description: Description: The plugin threw a _NullPointerException_ when a player's health went under 0.
+<p>
+<P>
+Description: The plugin threw a _NullPointerException_ when a player's health went under 0.
