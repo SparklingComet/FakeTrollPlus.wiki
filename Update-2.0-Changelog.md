@@ -2,6 +2,6 @@
 
 ### Commands
 ##### + Added /freeze
-Permission: _faketroll.freeze_
-Description: Freeze a player.
-Aliases: _none_
+<p>Permission: _faketroll.freeze_
+<p>Description: Freeze a player.
+<p>Aliases: _none_
