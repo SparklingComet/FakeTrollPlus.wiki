@@ -43,15 +43,15 @@
 ## Configuration </p>
 ### + Config version 2.0 </p>
 <p>Description: The configuration has been completely redesigned to allow lots and lots of more settings to customize the plugin, which were absent in previous versions. A few of the changes include: </p>
-* Added option to change the /fakebroadcast message; </p>
-* Added option to change the /fakealertmessage; </p>
-* Added option to change the /fakeafk message; </p>
-* Added option to enable/disable the plugin MOTD, for both ops and normal players; </p>
-* Added option to change the /fakeban message; </p>
-* Added option to change the /fakemsg message; </p>
-* Added option to change the /tprandom teleportation bounds (max x and z); </p>
-* Added option to enable/disable unexisting names when using /fchat; </p>
-* Added option to enable/disable the message on /tpr; </p>
+<p>* Added option to change the /fakebroadcast message; </p>
+<p>* Added option to change the /fakealertmessage; </p>
+<p>* Added option to change the /fakeafk message; </p>
+<p>* Added option to enable/disable the plugin MOTD, for both ops and normal players; </p>
+<p>* Added option to change the /fakeban message; </p>
+<p>* Added option to change the /fakemsg message; </p>
+<p>* Added option to change the /tprandom teleportation bounds (max x and z); </p>
+<p>* Added option to enable/disable unexisting names when using /fchat; </p>
+<p>* Added option to enable/disable the message on /tpr; </p>
 <p> </p>
 <P> </p>
 <p> </p>
