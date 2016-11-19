@@ -12,36 +12,36 @@
 <p> </p>
 <p> </p>
 ### + Added /fakepay </p>
-<p>Permission: _faketroll.fakepay_
-<p>Description: Fake a transaction.
-<p>Aliases: /fpay
-<p>
-<p>
-<p>### * Updated /ftp message
-<p>Permission: _none_
-<p>Description: Display plugin help.
-<p>Aliases: /ftp help
-<p>
-<p>
-<p>### * Fixed critical bug on /hurt
-<p>Description: The plugin threw a _NullPointerException_ when a player's health went under 0.
-<p>
-<p>
-<p>### * Added aliases to /fakebroadcast
-<p>Permission: _faketroll.fakebroadcast_
-<p>Description: Send an Essentials broadcast message to a single player, making them believe it is a server-wide broadcast.
-<p>Aliases: /fbc, /fbroad, /fbroadcast
-<p>
-<p>
-<p>### * Added aliases to /fakealert
-<p>Permission: _faketroll.fakealert_
-<p>Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast.
-<p>Aliases: /falert, /fbungeealert, /fbalert, /fakebungeealert
-<p>
-<P>
-<p>
-<p>## Configuration
-<p>### + Config version 2.0
+<p>Permission: _faketroll.fakepay_ </p>
+<p>Description: Fake a transaction. </p>
+<p>Aliases: /fpay </p>
+<p> </p>
+<p> </p>
+### * Updated /ftp message </p>
+<p>Permission: _none_ </p>
+<p>Description: Display plugin help. </p>
+<p>Aliases: /ftp help </p>
+<p> </p>
+<p> </p>
+### * Fixed critical bug on /hurt </p>
+<p>Description: The plugin threw a _NullPointerException_ when a player's health went under 0. </p>
+<p> </p>
+<p> </p>
+### * Added aliases to /fakebroadcast </p>
+<p>Permission: _faketroll.fakebroadcast_ </p>
+<p>Description: Send an Essentials broadcast message to a single player, making them believe it is a server-wide broadcast. </p>
+<p>Aliases: /fbc, /fbroad, /fbroadcast </p>
+<p> </p>
+<p> </p>
+### * Added aliases to /fakealert </p>
+<p>Permission: _faketroll.fakealert_ </p>
+<p>Description: Send a BungeeCord alert message to a single player, making them believe it is a server-wide broadcast. </p>
+<p>Aliases: /falert, /fbungeealert, /fbalert, /fakebungeealert </p>
+<p> </p>
+<P> </p>
+<p> </p>
+## Configuration </p>
+### + Config version 2.0 </p>
 <p>Description: The configuration has been completely redesigned to allow lots and lots of more settings to customize the plugin, which were absent in previous versions. A few of the changes include:
 * Added option to change the /fakebroadcast message;
 * Added option to change the /fakealertmessage;
@@ -52,15 +52,15 @@
 * Added option to change the /tprandom teleportation bounds (max x and z);
 * Added option to enable/disable unexisting names when using /fchat;
 * Added option to enable/disable the message on /tpr;
-<p>
-<P>
-<p>
-<p>## General Additions & Fixes
-<p>### * Huge code cleanup
-<p>Description: Changed the whole code structure and made a general cleanup. There will be another cleanup to remove more garbage in further versions.
-<p>
-<P>
-<p>### * Fixed critical bug on /hurt
-<p>Description: Description: The plugin threw a _NullPointerException_ when a player's health went under 0.
-<p>
-<P>
+<p> </p>
+<P> </p>
+<p> </p>
+## General Additions & Fixes </p>
+### * Huge code cleanup </p>
+<p>Description: Changed the whole code structure and made a general cleanup. There will be another cleanup to remove more garbage in further versions. </p>
+<p> </p>
+<P> </p>
+### * Fixed critical bug on /hurt </p>
+<p>Description: Description: The plugin threw a _NullPointerException_ when a player's health went under 0. </p>
+<p> </p>
+<P> </p>
