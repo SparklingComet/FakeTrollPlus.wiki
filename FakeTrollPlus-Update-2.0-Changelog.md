@@ -1,7 +1,7 @@
 ### Legend:
-* Additions are marked with a plus sign (+).
-* Bug fixes and tweaks are marked with an asterisk (*).
-* Removal is marked with a minus sign (-).
+Additions are marked with a plus sign (+).
+Bug fixes and tweaks are marked with an asterisk (*).
+Removal is marked with a minus sign (-).
 <p> 
 <p> 
 ## Commands
