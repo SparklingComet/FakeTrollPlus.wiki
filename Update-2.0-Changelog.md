@@ -1,6 +1,5 @@
-# Update 2.0 Changelog
 
-### Commands
+## Commands
 ##### + Added /freeze
 <p>Permission: _faketroll.freeze_
 <p>Description: Freeze a player.
