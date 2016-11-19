@@ -139,3 +139,15 @@
 <p>Usage: /forcecmd [target] [command] [args]
 <p>aliases: /fcmd
 <p>permission: faketrollplus.forcecmd
+
+### /freeze
+<p>Description: Freeze a player.
+<p>Usage: /freeze [target]
+<p>aliases: _none_
+<p>permission: faketrollplus.freeze
+
+### /fakepay
+<p>Description: Pretend to pay [amount] to the target.
+<p>Usage: /fpay [target] [amount]
+<p>aliases: /fpay
+<p>permission: faketrollplus.fakepay
