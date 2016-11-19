@@ -64,3 +64,7 @@
 <p>Description: Description: The plugin threw a _NullPointerException_ when a player's health went under 0. </p>
 <p> </p>
 <P> </p>
+### * Fixed bug on /fmsg </p>
+<p>Description: Description: The plugin threw a _NullPointerException_ when a player's health went under 0. </p>
+<p> </p>
+<P> </p>
