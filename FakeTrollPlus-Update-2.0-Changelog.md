@@ -1,17 +1,17 @@
-### Legend:
-<p>-Additions are marked with a plus sign (+).
-<p>- Bug fixes and tweaks are marked with an asterisk (*).
-<p>-Removal is marked with a minus sign (-).
-<p> 
+### Legend: </p>
+<p>-Additions are marked with a plus sign (+). </p>
+<p>- Bug fixes and tweaks are marked with an asterisk (*). </p>
+<p>-Removal is marked with a minus sign (-). </p>
+<p>  </p>
 <p> </p>
-## Commands
-<p>### + Added /freeze
-<p>Permission: _faketroll.freeze_
-<p>Description: Freeze a player.
-<p>Aliases: _none_
+## Commands </p>
+### + Added /freeze </p>
+<p>Permission: _faketroll.freeze_ </p>
+<p>Description: Freeze a player. </p>
+<p>Aliases: _none_ </p>
 <p> </p>
 <p> </p>
-<p>### + Added /fakepay
+### + Added /fakepay </p>
 <p>Permission: _faketroll.fakepay_
 <p>Description: Fake a transaction.
 <p>Aliases: /fpay
