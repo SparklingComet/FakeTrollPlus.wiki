@@ -1,9 +1,10 @@
-#### Legend:
+### Legend:
 * Additions are marked with a plus sign (+).
 * Bug fixes and tweaks are marked with an asterisk (*).
 * Removal is marked with a minus sign (-).
 <p>
-<p>## Commands
+<p>
+## Commands
 <p>### + Added /freeze
 <p>Permission: _faketroll.freeze_
 <p>Description: Freeze a player.
