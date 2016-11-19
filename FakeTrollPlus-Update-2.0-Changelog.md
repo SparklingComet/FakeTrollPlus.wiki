@@ -3,7 +3,7 @@
 <p>- Bug fixes and tweaks are marked with an asterisk (*).
 <p>-Removal is marked with a minus sign (-).
 <p> 
-<p> 
+<p> </p>
 ## Commands
 <p>### + Added /freeze
 <p>Permission: _faketroll.freeze_
