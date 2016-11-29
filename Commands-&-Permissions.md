@@ -151,3 +151,22 @@
 <p>Usage: /fpay [target] [amount]
 <p>aliases: /fpay
 <p>permission: faketrollplus.fakepay
+
+### /randominv
+<p>Description: Make a player open their own inventory through a GUI.
+<p>Usage: /randominv [target]
+<p>aliases: /openinv, /oi, /openinventory, /randominventory, /rinv
+<p>permission: faketrollplus.randominv
+
+### /renameitems
+<p>Description: Rename all items in a player's inventory to gibberish or to a set string. The second argument is optional.
+<p>Usage: /renameitems [target] [string]
+<p>aliases: /frename, /fakerename, /invrename
+<p>permission: faketrollplus.renameitems
+
+
+### /gibberish
+<p>Description: Change all the text a player sends in chat to human-unreadable random gibberish.
+<p>Usage: /gibberish [target]
+<p>aliases: _none_
+<p>permission: faketrollplus.gibberish
