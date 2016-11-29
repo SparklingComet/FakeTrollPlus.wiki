@@ -1,5 +1,3 @@
-# Commands and Permissions
-
 ## Commands description
 
 ### /faketrollplus
