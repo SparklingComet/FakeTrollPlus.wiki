@@ -10,7 +10,7 @@ This plugin allows server administrators to have some fun trolling their players
 
 
 ## Downloads
-You may download the latest version from [here](https://www.spigotmc.org/resources/faketrollplus-over-28-commands-to-troll-your-players-1-8-1-11-2.30762/).
+You may download the latest version from [here](https://www.spigotmc.org/resources/faketrollplus-over-28-commands-to-troll-your-players-1-8-1-11-2.30762/). If you wish to use an older version (not recommended!), see [here](https://www.spigotmc.org/resources/faketrollplus-over-30-commands-to-troll-your-players-1-8-1-11-2.30762/history).
 
 
 ## Discussion
