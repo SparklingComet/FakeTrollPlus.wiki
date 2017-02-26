@@ -168,3 +168,9 @@
 <p>Usage: /gibberish [target]
 <p>aliases: _none_
 <p>permission: faketrollplus.gibberish
+
+### /launch
+<p>Description: Launch a player in the air!
+<p>Usage: /launch [target] [height]
+<p>aliases: /shoot
+<p>permission: faketrollplus.launch
