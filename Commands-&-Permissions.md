@@ -1,4 +1,3 @@
-## Commands description
 
 ### /faketrollplus
 <p>Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file. If you leave it out, it will display the plugin's help page.</p>
