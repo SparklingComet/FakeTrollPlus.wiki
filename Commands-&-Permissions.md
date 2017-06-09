@@ -1,3 +1,4 @@
+***The list may be outdated. For an up-to-date list, click [here](https://github.com/SparklingComet/FakeTrollPlus/blob/master/src/main/resources/plugin.yml) or [here (raw)](https://raw.githubusercontent.com/SparklingComet/FakeTrollPlus/master/src/main/resources/plugin.yml).***
 
 ### /faketrollplus
 <p>Description: Show plugin help and version. If the first argument is reload, this will reload the plugin's configuration  file. If you leave it out, it will display the plugin's help page.</p>
